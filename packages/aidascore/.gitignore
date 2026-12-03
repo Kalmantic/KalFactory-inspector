@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-bin/
+app/dist/
+app/src-tauri/target/
+app/src-tauri/binaries/
+app/src-tauri/gen/
+*.tsbuildinfo
+report.html
+*.report.json
+.playwright-mcp/
+.DS_Store
+release/
+firebase-debug.log

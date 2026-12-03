@@ -1,0 +1,31 @@
+{
+  "name": "software-factory-inspector",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bottleneck Inspector: local coding-session and repository analysis for Software Factory.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kalmantic/Software-Factory-Inspector.git"
+  },
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "../Software-Factory-Core/node_modules/.bin/oxlint .",
+    "test:contribution": "node --test contribution.test.mjs",
+    "test": "node --experimental-strip-types --test report-shape.test.ts report-screen.test.ts repo-insights.test.ts repo-insights-persistence.test.ts repo-insights-parity.test.ts",
+    "build": "npm --prefix packages/aidascore run build",
+    "format": "../Software-Factory-Core/node_modules/.bin/oxfmt .",
+    "format:check": "../Software-Factory-Core/node_modules/.bin/oxfmt --check ."
+  },
+  "dependencies": {
+    "aidascore": "file:./packages/aidascore",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "typescript": "^5.9.3"
+  }
+}

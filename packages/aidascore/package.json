@@ -1,0 +1,45 @@
+{
+  "name": "aidascore",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Analyze your AI coding sessions (Claude Code, Codex, Cursor) and get recommendations on what to learn, what to fix in your practices, and how to harden your agent security posture. Local-first, zero network, no API key.",
+  "keywords": [
+    "ai-coding",
+    "claude-code",
+    "cli",
+    "codex",
+    "cursor",
+    "developer-productivity",
+    "security",
+    "session-analysis",
+    "static-analysis"
+  ],
+  "license": "MIT",
+  "bin": {
+    "bottleneck-inspector": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "dev": "tsc -p tsconfig.json --watch",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/cli.js",
+    "test": "node --test \"tests/*.test.js\"",
+    "pretest": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
