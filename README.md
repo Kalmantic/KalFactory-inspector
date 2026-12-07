@@ -1,6 +1,6 @@
 # Open Factory AI
 
-**Bottleneck Inspector for Software Factory**
+**KalFactory Inspector — Bottleneck Inspector for Software Factory**
 
 Learn more at [openfactoryai.co](https://openfactoryai.co).
 
@@ -11,13 +11,13 @@ scan needs no API key and uploads no reports or transcripts.
 
 ## Install
 
-Install [Software-Factory-Core](https://github.com/Kalmantic/Software-Factory-Core)
-and [Software-Factory-Plugins](https://github.com/Kalmantic/Software-Factory-Plugins)
+Install [KalFactory-core](https://github.com/Kalmantic/KalFactory-core)
+and [KalFactory-plugins](https://github.com/Kalmantic/KalFactory-plugins)
 as siblings, then add this repository:
 
 ```sh
-git clone https://github.com/Kalmantic/Software-Factory-Inspector.git
-cd Software-Factory-Inspector
+git clone https://github.com/Kalmantic/KalFactory-inspector.git
+cd KalFactory-inspector
 npm ci
 npm ci --prefix packages/aidascore
 npm run build
@@ -28,7 +28,7 @@ Start Core's daemon, enable plugins in Settings, and install the Inspector from
 the Core checkout:
 
 ```sh
-npm run cli -- plugin install ../Software-Factory-Inspector
+npm run cli -- plugin install ../KalFactory-inspector
 npm run cli -- plugin ls
 ```
 

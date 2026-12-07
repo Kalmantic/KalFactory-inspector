@@ -6,17 +6,17 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Kalmantic/Software-Factory-Inspector.git"
+    "url": "https://github.com/Kalmantic/KalFactory-inspector.git"
   },
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "lint": "../Software-Factory-Core/node_modules/.bin/oxlint .",
+    "lint": "../KalFactory-core/node_modules/.bin/oxlint .",
     "test:contribution": "node --test contribution.test.mjs",
     "test": "node --experimental-strip-types --test report-shape.test.ts report-screen.test.ts repo-insights.test.ts repo-insights-persistence.test.ts repo-insights-parity.test.ts",
     "build": "npm --prefix packages/aidascore run build",
-    "format": "../Software-Factory-Core/node_modules/.bin/oxfmt .",
-    "format:check": "../Software-Factory-Core/node_modules/.bin/oxfmt --check ."
+    "format": "../KalFactory-core/node_modules/.bin/oxfmt .",
+    "format:check": "../KalFactory-core/node_modules/.bin/oxfmt --check ."
   },
   "dependencies": {
     "aidascore": "file:./packages/aidascore",

@@ -10,7 +10,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import vm from "node:vm";
 
 const pluginRoot = path.dirname(fileURLToPath(import.meta.url));
-const hostRoot = process.env.OPENKALS_ROOT ?? path.resolve(pluginRoot, "../Software-Factory-Core");
+const hostRoot = process.env.OPENKALS_ROOT ?? path.resolve(pluginRoot, "../KalFactory-core");
 if (!path.isAbsolute(hostRoot)) throw new Error("OPENKALS_ROOT must be an absolute path");
 
 if (process.argv[2] !== "worker")

@@ -10,7 +10,7 @@ import vm from "node:vm";
 const pluginDirectory = path.dirname(fileURLToPath(import.meta.url));
 const hostDirectory = process.env.PROFILER_TEST_HOST_SOURCE
   ? path.resolve(process.env.PROFILER_TEST_HOST_SOURCE)
-  : path.resolve(pluginDirectory, "..", "openKals");
+  : path.resolve(pluginDirectory, "..", "KalFactory-core");
 const compilerPath = path.join(
   hostDirectory,
   "packages/server/dist/server/server/plugins/compiler.js",
