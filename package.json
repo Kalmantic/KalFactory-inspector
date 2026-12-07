@@ -2,7 +2,7 @@
   "name": "software-factory-inspector",
   "version": "0.1.0",
   "private": true,
-  "description": "Bottleneck Inspector: local coding-session and repository analysis for Software Factory.",
+  "description": "Bottleneck Inspector: local coding-session and repository analysis for KalFactory.",
   "license": "MIT",
   "repository": {
     "type": "git",
