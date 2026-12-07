@@ -1,12 +1,12 @@
 # Open Factory AI
 
-**KalFactory Inspector — Bottleneck Inspector for Software Factory**
+**KalFactory Inspector — Bottleneck Inspector for KalFactory**
 
 Learn more at [openfactoryai.co](https://openfactoryai.co).
 
 Bottleneck Inspector analyzes coding sessions and repository readiness locally.
 It provides session findings, practices/security observations, estimated waste
-and repository-scoped summaries to Software Factory. The deterministic light
+and repository-scoped summaries to KalFactory. The deterministic light
 scan needs no API key and uploads no reports or transcripts.
 
 ## Install
@@ -41,7 +41,7 @@ remain stable for existing Factory integrations.
 
 The plugin uses the last 30 days, capped at 80 sessions per transcript source.
 Its current transcript adapters support Claude Code, Codex and Cursor. Other
-providers may run in Software Factory without having an Inspector adapter.
+providers may run in KalFactory without having an Inspector adapter.
 Missing transcripts and zero-session results do not establish a clean bill of
 health. Findings are retrospective analysis, not proof that a Factory run passed.
 
