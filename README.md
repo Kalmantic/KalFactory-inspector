@@ -1,8 +1,8 @@
-# Open Factory AI
+# KalFactory Inspector
 
 **KalFactory Inspector — Bottleneck Inspector for KalFactory**
 
-Learn more at [openfactoryai.co](https://openfactoryai.co).
+Learn more at [kalmantic.com/kalfactory](https://www.kalmantic.com/kalfactory).
 
 Bottleneck Inspector analyzes coding sessions and repository readiness locally.
 It provides session findings, practices/security observations, estimated waste
@@ -69,3 +69,7 @@ Run focused tests for your changes. GitHub Actions is disabled for this import.
 
 Licensed under [MIT](LICENSE). The engine was originally developed as AIDA Score;
 its attribution is retained in [NOTICE](NOTICE) and its package license.
+
+---
+
+Built by [Kalmantic](https://www.kalmantic.com): Kalmantic is an applied AI lab that studies the work AI can do, builds tools that do it reliably, and publishes open research; teams use our tools or engage us to solve their applied AI problems.
