@@ -1,7 +1,7 @@
 /**
  * Report theme.
  *
- * Surfaces, ink, and accent come from the OpenFactoryAI design system so the
+ * Surfaces, ink, and accent come from the Kalmantic design system so the
  * report reads as part of the same family: `--signal` teal, `--brand` blue,
  * Inter and JetBrains Mono, and the `--terminal-*` set as the dark surface.
  *
